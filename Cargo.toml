@@ -66,7 +66,7 @@ clap             = { version = "4",    features = ["derive"] }
 # feature requires rustc ≥ 1.93 (wasmtime 45 MSRV); the rest of the workspace
 # keeps its 1.88 promise since these are pulled only under that opt-in feature.
 wasmtime         = "45"
-wasmtime-wasi    = "45"
+wasmtime-wasi    = "46"
 notify           = "8"
 
 # OS keychain
