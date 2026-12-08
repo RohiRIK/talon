@@ -37,3 +37,7 @@ updates:
     labels:
       - deps
     open-pull-requests-limit: 5
+  - package-ecosystem: docker
+    directory: /
+    schedule:
+      interval: weekly

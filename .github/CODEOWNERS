@@ -1,17 +1,17 @@
 # Default owner for everything not matched below.
-* @rohirikman
+* @RohiRIK
 
 # Crate-level ownership (expand as the team grows)
-/crates/talon-core/     @rohirikman
-/crates/talon-llm/      @rohirikman
-/crates/talon-memory/   @rohirikman
-/crates/talon-tools/    @rohirikman
-/crates/talon-gateway/  @rohirikman
-/crates/talon-plugins/  @rohirikman
-/talon/                 @rohirikman
+/crates/talon-core/     @RohiRIK
+/crates/talon-llm/      @RohiRIK
+/crates/talon-memory/   @RohiRIK
+/crates/talon-tools/    @RohiRIK
+/crates/talon-gateway/  @RohiRIK
+/crates/talon-plugins/  @RohiRIK
+/talon/                 @RohiRIK
 
 # CI / release pipeline
-/.github/workflows/     @rohirikman
+/.github/workflows/     @RohiRIK
 
 # Security policy
-/.github/SECURITY.md    @rohirikman
+/.github/SECURITY.md    @RohiRIK
