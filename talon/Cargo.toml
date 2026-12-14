@@ -36,7 +36,7 @@ serde_json.workspace         = true
 uuid.workspace               = true
 chrono.workspace             = true
 inquire.workspace            = true
-toml                         = "0.8"
+toml                         = "0.9"
 
 # feature = "otel" — OTLP span export (criterion 18). Versions move in
 # lockstep: tracing-opentelemetry 0.29 ↔ opentelemetry 0.28.
