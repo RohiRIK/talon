@@ -27,7 +27,7 @@ tempfile = "3"
 # Web tools (Phase 5): readable-text extraction (Readability port).
 dom_smoothie = "0.17"
 # MCP config (Phase 5): ~/.talon/mcp_servers.toml
-toml = "0.8"
+toml = "0.9"
 
 # Browser tool (Phase 5, experimental): headless Chrome via CDP. Off by default.
 [dependencies.headless_chrome]
